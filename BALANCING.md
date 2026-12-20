@@ -1,0 +1,8 @@
+# Balanceamento inicial (proposto, não extraído do original)
+Range inicial 150; marcos Z 20/320/620/920/1220/1520/1820/2120/2420 associados a Range 0/150/750/3000/15000/75000/300000/1000000/5000000. Interpolar e limitar. Primeira região inteira acessível inicialmente.
+## Espécies
+Cinco espécies por região, pesos 50/25/15/8/2; renda base inicial 1/3/7/15/40 moedas/s. Multiplicador por região 1/4/12/35/100/300/900/2700. Raridades comum, incomum, raro, épico, lendário; expandir posteriormente.
+## Tamanhos
+Normal 70% x1; grande 20% x1.5; enorme 8% x2; gigante 1.8% x4; colossal 0.2% x10. Mutações normal 85% x1; prata 10% x1.5; ouro 4% x2; diamante 0.9% x5; cósmico 0.1% x15. Sorte altera pesos raros por fórmula configurável, por exemplo peso_i * luck^(i/4) para índice i começando em zero, normalizar. Limitar luck a 100. Dados faces 1,1,1,2,2,3 equiprováveis inicialmente. Mostrar chances condicionais corretas; não chamar chance condicional de chance global.
+## Equipamentos
+Corda velha grátis 1 dado; couro 1000 2 dados; reforçado 10000 3; ferro 100000 4; ouro 1000000 5; cristal 10000000 6. Cooldown inicial 1.5s, mínimo 0.8s. Treino madeira grátis +5, palha 300 +15, pedra 2000 +50, ferro 15000 +200, ouro 100000 +1000, cristal 750000 +5000. Expandir conforme regiões. Venda = 60 × renda/s. Slots 8 iniciais, +2 por melhoria até 20, depois +5 até 30; custo inicial 2000, dobra por nível. Inventário 30 guardados, expansão +10. Ajustar economia com simulação de tempo até compras e testes reais; evitar progressão excessivamente lenta ou inflação. Renda final = base × tamanho × mutação; arredondar de forma consistente.
