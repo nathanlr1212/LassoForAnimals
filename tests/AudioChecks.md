@@ -13,9 +13,15 @@ New-Item -ItemType Directory -Force build | Out-Null
 
 Build, sourcemap e compilação passaram. Um teste temporário em Luau com eventos, relógio e áudio simulados passou para inicialização dupla, ausência de perfil, áudio indisponível, recusas, confirmação, captura ascendente, interrupção pelo mute, reativação e 100 treinos consecutivos. Ao final havia três objetos e nenhuma tarefa pendente. O teste não reproduziu áudio real.
 
-## Play pendente
+## Play no Studio aberto
 
-A tentativa de abrir o build local gerou um dump e não conectou uma nova sessão. Nenhum som foi ouvido. Abra o build acima no Studio e inicie Play. Execute primeiro ClientChecks, Walk, os 42 testes de servidor e MapChecks conforme a seção de testes do README.
+O build separado não abriu. Na sessão já aberta com o áudio anterior, passaram os 42 testes do servidor, MapChecks (11 passagens, 4 barreiras, 216 raios), ClientChecks e Walk. O personagem renasceu e a saída de áudio continuou conectada.
+
+O código de AudioFeedback foi executado temporariamente no cliente de Play com BindableEvents e perfil simulados. Com duas chamadas start, foram criados um AudioPlayer, uma saída e um Wire. O evento IsPlaying registrou captura (1,15 e 1,55), ação (1,08) e quatro treinos (1,65). Sem perfil e nas recusas não houve reprodução. Silenciar interrompeu a primeira nota e cancelou a segunda mesmo após reativar. A ação seguinte tocou. O reprodutor permaneceu pronto após renascer.
+
+## Validação integrada pendente
+
+Faltam escuta humana e teste com o Preferences da branch, perfil real, menu, compra e demais resultados do servidor. Abra o build acima no Studio e inicie Play. Execute primeiro ClientChecks, Walk, os 42 testes de servidor e MapChecks conforme a seção de testes do README.
 
 No cliente, execute antes e depois dos testes e após renascer.
 
