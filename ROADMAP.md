@@ -115,3 +115,12 @@ Em Play, 42/42 testes passaram, incluindo virada UTC, prêmio de índice único,
 - Atualizados `Preferences.luau`, `LassoController.luau`, a interface, os textos e a validação das preferências no servidor. O som de resposta usa o arquivo integrado do Roblox.
 - Executados `rojo build`, `rojo sourcemap`, análise Luau e Play com 42/42 testes aprovados. O simulador de iPhone 17 Pro em paisagem exibiu os comandos. O servidor aceitou as quatro preferências e ignorou a chave indevida cash. O áudio indicou carregamento. Após restaurar a tela padrão, Mirar abriu o retículo ampliado de 52 pixels. A cópia local foi salva.
 - Pendentes o gesto de lançamento em tela sensível ao toque, controle físico, revisão de áudio e testes com seis clientes independentes. Os cliques automatizados no simulador móvel não confirmaram a ativação da mira.
+
+### Fase 12 - Studio, versao 7
+Integrado AudioFeedback em Preferences no lugar 139939297034445, preservando os ajustes do Studio. Play com 40 modelos, 48 animais ativos, uma base atribuida e RanchFeedback pronto. Evento simulado de treino confirmou velocidade 1.65, volume 0.14 e parada. Salvo no Roblox sem publicar. Pendente identificar origem do aviso de tipo do asset 203785492 no console e validar sons em partida real. A copia local difere do Studio.
+
+### Fase 12 - Audio, versao 10
+27 efeitos no cliente com timbres integrados, gestos do laco e abertura de caixa. Build Rojo e compilacao Luau do cliente passaram. Play isolado: 74/74 notas e zero disparos apos silenciar. Treino simulado pelo servidor acionou tres camadas. Gerados 27 WAVs alternativos originais sem upload. Pendente escuta em aparelhos, teste ponta a ponta e origem do aviso de asset 203785492. Ver tests/AudioChecks.md.
+
+### Fase 12 - Studio versao 12
+Adicionado suporte a um clipe por evento em AudioFeedback. Rojo e compilacao do cliente passaram. Play isolado sem IDs: 74 notas, zero disparos apos silenciar. Fluxo ElevenLabs com 27 efeitos configurados em SFX v3. Fila gratuita ocupada, sem geracao, upload ou teste de clipes v3.

@@ -85,6 +85,7 @@ local function begin()
 	if not tool then return end
 	local token = {}
 	charge = token
+	require(script.Parent.AudioFeedback).play("Wind")
 	fx(tool, player, nil, function() return charge == token end)
 end
 local function release()
@@ -94,6 +95,7 @@ local function release()
 	if not tool or not ctx.aiming or not charRoot then return end
 	local origin = aim.origin(charRoot.Position)
 	local target = focus and focus.model.Hitbox.Position
+	require(script.Parent.AudioFeedback).play("Cast")
 	if target then
 		fx(tool, player, target)
 		ctx.remotes.CaptureRequest:FireServer(focus.source.Name, ((focus.frame*focus.offset).Position-origin).Unit)
@@ -101,6 +103,7 @@ local function release()
 		local cam = workspace.CurrentCamera
 		local p = pointer or cam.ViewportSize/2
 		local ray = cam:ViewportPointToRay(p.X,p.Y)
+		require(script.Parent.AudioFeedback).play("Miss")
 		fx(tool, player, origin + ray.Direction*45)
 		ctx.notify(S.Reason.Miss, UI.red)
 	end
@@ -112,7 +115,11 @@ end)
 throw.InputEnded:Connect(function(input)
 	if input.UserInputType == Enum.UserInputType.Touch then release() end
 end)
-local function zoom(delta) fov = math.clamp(fov + delta,15,70) end
+local function zoom(delta)
+	local nextFov = math.clamp(fov + delta,15,70)
+	if fov ~= nextFov then require(script.Parent.AudioFeedback).play("Zoom") end
+	fov = nextFov
+end
 local plus = UI.button(ctx.root,"ZoomIn","+",D(44,44),U(1,-62,.45,-49),UI.cream,function() zoom(-7) end)
 local minus = UI.button(ctx.root,"ZoomOut","−",D(44,44),U(1,-62,.45,4),UI.cream,function() zoom(7) end)
 

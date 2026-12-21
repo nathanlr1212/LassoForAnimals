@@ -40,6 +40,8 @@ local function crate(scene)
 end
 
 local function reveal(record,dice)
+	local audio = require(script.Parent.AudioFeedback)
+	audio.play("Roll")
 	if ctx.busy then return end
 	ctx.setAim(false)
 	ctx.busy = true
@@ -99,6 +101,7 @@ local function reveal(record,dice)
 		end
 		if not opened then
 			opened=true
+			audio.play(if record.rarity >= 4 then "Rare" else "Reveal")
 			model.Parent=scene
 			title.Text=S.Species[record.speciesId]
 			title.TextSize=29
