@@ -124,3 +124,5 @@ Integrado AudioFeedback em Preferences no lugar 139939297034445, preservando os 
 
 ### Fase 12 - Studio versao 12
 Adicionado suporte a um clipe por evento em AudioFeedback. Rojo e compilacao do cliente passaram. Play isolado sem IDs: 74 notas, zero disparos apos silenciar. Fluxo ElevenLabs com 27 efeitos configurados em SFX v3. Fila gratuita ocupada, sem geracao, upload ou teste de clipes v3.
+
+Fase 12 - ElevenLabs SFX v3 gerou Aim, Zoom, Capture e Bought em assets/audio/ElevenLabsV3 (PCM16 mono 44100 Hz). Outros 23 efeitos sem geracao por fila gratuita ocupada. Importacao e IDs Roblox pendentes.
