@@ -1,0 +1,46 @@
+# Áudio do cliente • fase 12
+
+## Verificação local
+
+Na raiz da branch, use PowerShell com Rojo 7.8.1 e a CLI Luau.
+
+```powershell
+New-Item -ItemType Directory -Force build | Out-Null
+.tools\rojo\rojo.exe build default.project.json -o build\LassoForAnimals.rbxl
+.tools\rojo\rojo.exe sourcemap default.project.json --include-non-scripts -o build\sourcemap.json
+.tools\luau\luau-compile.exe --null src/client/Preferences.luau src/client/AudioFeedback.luau
+```
+
+Build, sourcemap e compilação passaram. Um teste temporário em Luau com eventos, relógio e áudio simulados passou para inicialização dupla, ausência de perfil, áudio indisponível, recusas, confirmação, captura ascendente, interrupção pelo mute, reativação e 100 treinos consecutivos. Ao final havia três objetos e nenhuma tarefa pendente. O teste não reproduziu áudio real.
+
+## Play pendente
+
+A tentativa de abrir o build local gerou um dump e não conectou uma nova sessão. Nenhum som foi ouvido. Abra o build acima no Studio e inicie Play. Execute primeiro ClientChecks, Walk, os 42 testes de servidor e MapChecks conforme a seção de testes do README.
+
+No cliente, execute antes e depois dos testes e após renascer.
+
+```luau
+local sound = game:GetService("SoundService")
+local players, outputs, wires = 0, 0, 0
+for _, obj in sound:GetChildren() do
+    if obj.Name == "RanchFeedback" and obj:IsA("AudioPlayer") then
+        players += 1
+        for _, wire in obj:GetChildren() do
+            if wire:IsA("Wire") then
+                wires += 1
+                assert(wire.SourceInstance == obj and wire.TargetInstance == sound.RanchOutput)
+            end
+        end
+        print("Áudio pronto", obj.IsReady)
+    elseif obj.Name == "RanchOutput" and obj:IsA("AudioDeviceOutput") then
+        outputs += 1
+    end
+end
+assert(players == 1 and outputs == 1 and wires == 1)
+```
+
+- Com áudio pronto e som habilitado, capture um animal. Ouça duas notas ascendentes, separadas por 130 ms.
+- Treine repetidamente. Cada sucesso deve produzir um toque de até 90 ms, sem fila. Um novo sucesso interrompe o anterior.
+- Faça uma compra válida e confira uma confirmação suave. Tente uma compra sem saldo e confirme silêncio.
+- Silencie entre as notas de uma captura. Para facilitar o teste, aumente temporariamente capture.gap para 2 no módulo da cópia de teste antes de Play. Confirme que a atualização do perfil chegou antes da segunda nota. Reative e confira que nenhuma nota antiga retorna. Restaure o intervalo original.
+- Repita os três sucessos com som desligado e depois ligado. Reinicie o personagem e repita. Confira que nenhum efeito se repete indevidamente e que a contagem acima permanece estável.
