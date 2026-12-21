@@ -1,0 +1,95 @@
+{
+  "name": "LassoForAnimals",
+  "servePort": 34872,
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": true
+      },
+      "$ignoreUnknownInstances": true,
+      "GeneratedMap": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true
+      },
+      "PlayerPlots": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true
+      },
+      "ActiveAnimals": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "ClockTime": 14.4,
+        "Brightness": 2.1,
+        "ExposureCompensation": -0.25,
+        "GlobalShadows": true,
+        "Ambient": [
+          0.47,
+          0.44,
+          0.53
+        ],
+        "OutdoorAmbient": [
+          0.63,
+          0.67,
+          0.76
+        ],
+        "FogStart": 680,
+        "FogEnd": 3400,
+        "FogColor": [
+          0.76,
+          0.89,
+          1
+        ]
+      }
+    },
+    "ReplicatedStorage": {
+      "Configs": {
+        "$path": "src/shared/Configs"
+      },
+      "Shared": {
+        "$path": "src/shared/Shared"
+      },
+      "Remotes": {
+        "$className": "Folder"
+      }
+    },
+    "ServerStorage": {
+      "AnimalModels": {
+        "$className": "Folder"
+      },
+      "LassoModels": {
+        "$className": "Folder"
+      },
+      "TrainingModels": {
+        "$className": "Folder"
+      },
+      "PlotTemplates": {
+        "$className": "Folder"
+      },
+      "MapChecks": {
+        "$path": "tests/MapChecks.luau"
+      },
+      "UnitTest": {
+        "$path": "tests/UnitTest"
+      }
+    },
+    "ServerScriptService": {
+      "$path": "src/server",
+      "$ignoreUnknownInstances": true
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "src/client",
+        "$ignoreUnknownInstances": true
+      }
+    },
+    "StarterGui": {
+      "$path": "src/gui",
+      "$ignoreUnknownInstances": true
+    }
+  }
+}

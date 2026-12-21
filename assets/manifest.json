@@ -1,0 +1,2777 @@
+{
+  "assets": [
+    {
+      "name": "Oak",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Oak.blend",
+      "export": "exports/environment/Oak.glb",
+      "preview": "previews/environment/Oak.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        16.3048,
+        17.7162,
+        12.0907
+      ],
+      "materials": [
+        "Bark",
+        "Leaf",
+        "LeafDark",
+        "LeafLight",
+        "Wood"
+      ],
+      "animations": [],
+      "triangles": 84,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Fence",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Fence.blend",
+      "export": "exports/environment/Fence.glb",
+      "preview": "previews/environment/Fence.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        20.12,
+        4.45,
+        1.32
+      ],
+      "materials": [
+        "Bark",
+        "Honey",
+        "Wood"
+      ],
+      "animations": [],
+      "triangles": 72,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Hay",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Hay.blend",
+      "export": "exports/environment/Hay.glb",
+      "preview": "previews/environment/Hay.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        6.0,
+        3.5,
+        4.1
+      ],
+      "materials": [
+        "Straw",
+        "Twine"
+      ],
+      "animations": [],
+      "triangles": 36,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Stall",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Stall.blend",
+      "export": "exports/environment/Stall.glb",
+      "preview": "previews/environment/Stall.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        18.0,
+        13.7,
+        10.9892
+      ],
+      "materials": [
+        "Bark",
+        "Canvas",
+        "Cream",
+        "Honey",
+        "Roof",
+        "Wood"
+      ],
+      "animations": [],
+      "triangles": 300,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Barn",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Barn.blend",
+      "export": "exports/environment/Barn.glb",
+      "preview": "previews/environment/Barn.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        35.6676,
+        36.7338,
+        40.0
+      ],
+      "materials": [
+        "Brick",
+        "Coal",
+        "Cream",
+        "Roof",
+        "Scarlet",
+        "Slate"
+      ],
+      "animations": [],
+      "triangles": 396,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Cow",
+      "category": "animals",
+      "version": 2,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Cow.blend",
+      "export": "exports/animals/Cow_Idle.fbx",
+      "preview": "previews/animals/Cow.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        3.35407,
+        4.55952,
+        5.24178
+      ],
+      "triangles": 708,
+      "materials": [
+        "Cow_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Cow_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Cow_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Cow_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Chicken",
+      "category": "animals",
+      "version": 2,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Chicken.blend",
+      "export": "exports/animals/Chicken_Idle.fbx",
+      "preview": "previews/animals/Chicken.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        1.63993,
+        2.323,
+        2.4782
+      ],
+      "triangles": 312,
+      "materials": [
+        "Chicken_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "HindL",
+        "WingL",
+        "HindR",
+        "WingR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Chicken_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Chicken_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Chicken_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Pig",
+      "category": "animals",
+      "version": 2,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Pig.blend",
+      "export": "exports/animals/Pig_Idle.fbx",
+      "preview": "previews/animals/Pig.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.152,
+        2.64215,
+        3.7335
+      ],
+      "triangles": 536,
+      "materials": [
+        "Pig_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Pig_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Pig_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Pig_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Sheep",
+      "category": "animals",
+      "version": 2,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Sheep.blend",
+      "export": "exports/animals/Sheep_Idle.fbx",
+      "preview": "previews/animals/Sheep.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.50926,
+        2.93183,
+        3.8025
+      ],
+      "triangles": 432,
+      "materials": [
+        "Sheep_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Sheep_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Sheep_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Sheep_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Horse",
+      "category": "animals",
+      "version": 2,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Horse.blend",
+      "export": "exports/animals/Horse_Idle.fbx",
+      "preview": "previews/animals/Horse.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.24,
+        5.01182,
+        6.0399
+      ],
+      "triangles": 564,
+      "materials": [
+        "Horse_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Horse_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Horse_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Horse_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "OldRope",
+      "category": "lassos",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/lassos/OldRope.blend",
+      "export": "exports/lassos/OldRope.glb",
+      "preview": "previews/lassos/OldRope.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.54995,
+        3.14995,
+        0.546
+      ],
+      "triangles": 1216,
+      "materials": [
+        "OldRope_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "WoodDummy",
+      "category": "training",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/training/WoodDummy.blend",
+      "export": "exports/training/WoodDummy.glb",
+      "preview": "previews/training/WoodDummy.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        5.4,
+        6.41,
+        2.6
+      ],
+      "triangles": 660,
+      "materials": [
+        "WoodDummy_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Vendor",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Vendor.blend",
+      "export": "exports/environment/Vendor.glb",
+      "preview": "previews/environment/Vendor.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        4.06,
+        7.52,
+        3.85
+      ],
+      "materials": [
+        "Bark",
+        "Canvas",
+        "Coal",
+        "Cream",
+        "Freckle",
+        "Hair",
+        "Honey",
+        "Peach",
+        "Roof",
+        "Scarlet",
+        "Straw"
+      ],
+      "animations": [],
+      "triangles": 432,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Cactus",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Cactus.blend",
+      "export": "exports/environment/Cactus.glb",
+      "preview": "previews/environment/Cactus.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        12.0,
+        16.95,
+        3.75
+      ],
+      "materials": [
+        "Bloom",
+        "Bud",
+        "Cactus",
+        "Straw"
+      ],
+      "animations": [],
+      "triangles": 180,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Pumpkin",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Pumpkin.blend",
+      "export": "exports/environment/Pumpkin.glb",
+      "preview": "previews/environment/Pumpkin.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        13.86,
+        11.9473,
+        10.03
+      ],
+      "materials": [
+        "Bud",
+        "Coal",
+        "Glow",
+        "Moss",
+        "Pumpkin",
+        "Rind",
+        "Straw"
+      ],
+      "animations": [],
+      "triangles": 180,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Dynamo",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Dynamo.blend",
+      "export": "exports/environment/Dynamo.glb",
+      "preview": "previews/environment/Dynamo.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        14.9395,
+        17.9,
+        7.0
+      ],
+      "materials": [
+        "Alloy",
+        "Coal",
+        "Energy",
+        "Steel"
+      ],
+      "animations": [],
+      "triangles": 312,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Ruin",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Ruin.blend",
+      "export": "exports/environment/Ruin.glb",
+      "preview": "previews/environment/Ruin.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        20.0,
+        18.8751,
+        7.255
+      ],
+      "materials": [
+        "Emerald",
+        "Leaf",
+        "LeafLight",
+        "Moss",
+        "Stone"
+      ],
+      "animations": [],
+      "triangles": 216,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Cherry",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Cherry.blend",
+      "export": "exports/environment/Cherry.glb",
+      "preview": "previews/environment/Cherry.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        23.4398,
+        21.17,
+        15.7271
+      ],
+      "materials": [
+        "Bark",
+        "Cherry",
+        "Hair",
+        "Petal",
+        "Pink"
+      ],
+      "animations": [],
+      "triangles": 144,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Coral",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Coral.blend",
+      "export": "exports/environment/Coral.glb",
+      "preview": "previews/environment/Coral.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        14.31,
+        16.35,
+        10.0747
+      ],
+      "materials": [
+        "Azure",
+        "Bloom",
+        "Reef",
+        "Salmon"
+      ],
+      "animations": [],
+      "triangles": 192,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Fir",
+      "category": "environment",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/environment/Fir.blend",
+      "export": "exports/environment/Fir.glb",
+      "preview": "previews/environment/Fir.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        14.8747,
+        22.39,
+        14.8747
+      ],
+      "materials": [
+        "Bark",
+        "Fir",
+        "Pine",
+        "Snow"
+      ],
+      "animations": [],
+      "triangles": 120,
+      "importStatus": "local_parts_only",
+      "glbRoundTrip": true
+    },
+    {
+      "name": "Lizard",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Lizard.blend",
+      "export": "exports/animals/Lizard_Idle.fbx",
+      "preview": "previews/animals/Lizard.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        1.88,
+        1.68,
+        5.74338
+      ],
+      "triangles": 300,
+      "materials": [
+        "Lizard_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Lizard_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Lizard_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Lizard_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Desert"
+    },
+    {
+      "name": "Scorpion",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Scorpion.blend",
+      "export": "exports/animals/Scorpion_Idle.fbx",
+      "preview": "previews/animals/Scorpion.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        4.31,
+        3.205,
+        4.895
+      ],
+      "triangles": 468,
+      "materials": [
+        "Scorpion_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "HindL0",
+        "HindL1",
+        "HindL2",
+        "HindL3",
+        "ForeL",
+        "HindR0",
+        "HindR1",
+        "HindR2",
+        "HindR3",
+        "ForeR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Scorpion_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Scorpion_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Scorpion_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Desert"
+    },
+    {
+      "name": "Fennec",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Fennec.blend",
+      "export": "exports/animals/Fennec_Idle.fbx",
+      "preview": "previews/animals/Fennec.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.18793,
+        4.03536,
+        4.90999
+      ],
+      "triangles": 336,
+      "materials": [
+        "Fennec_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Fennec_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Fennec_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Fennec_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Desert"
+    },
+    {
+      "name": "Camel",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Camel.blend",
+      "export": "exports/animals/Camel_Idle.fbx",
+      "preview": "previews/animals/Camel.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.11,
+        5.44304,
+        5.897
+      ],
+      "triangles": 360,
+      "materials": [
+        "Camel_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Camel_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Camel_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Camel_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Desert"
+    },
+    {
+      "name": "Cobra",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Cobra.blend",
+      "export": "exports/animals/Cobra_Idle.fbx",
+      "preview": "previews/animals/Cobra.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        4.41266,
+        3.815,
+        4.07372
+      ],
+      "triangles": 300,
+      "materials": [
+        "Cobra_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "WingL",
+        "WingR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Cobra_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Cobra_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Cobra_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Desert"
+    },
+    {
+      "name": "Bat",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Bat.blend",
+      "export": "exports/animals/Bat_Idle.fbx",
+      "preview": "previews/animals/Bat.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        5.86413,
+        3.36107,
+        3.19624
+      ],
+      "triangles": 348,
+      "materials": [
+        "Bat_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "Tail",
+        "HindL",
+        "WingL",
+        "HindR",
+        "WingR"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Bat_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Bat_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Bat_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Haunted"
+    },
+    {
+      "name": "GhostCat",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/GhostCat.blend",
+      "export": "exports/animals/GhostCat_Idle.fbx",
+      "preview": "previews/animals/GhostCat.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.33303,
+        3.29521,
+        4.69846
+      ],
+      "triangles": 360,
+      "materials": [
+        "GhostCat_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/GhostCat_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/GhostCat_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/GhostCat_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Haunted"
+    },
+    {
+      "name": "Raven",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Raven.blend",
+      "export": "exports/animals/Raven_Idle.fbx",
+      "preview": "previews/animals/Raven.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.15,
+        2.99676,
+        4.41386
+      ],
+      "triangles": 264,
+      "materials": [
+        "Raven_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "Tail",
+        "HindL",
+        "WingL",
+        "HindR",
+        "WingR"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Raven_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Raven_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Raven_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Haunted"
+    },
+    {
+      "name": "Wolf",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Wolf.blend",
+      "export": "exports/animals/Wolf_Idle.fbx",
+      "preview": "previews/animals/Wolf.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.45603,
+        3.22759,
+        4.8906
+      ],
+      "triangles": 396,
+      "materials": [
+        "Wolf_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Wolf_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Wolf_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Wolf_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Haunted"
+    },
+    {
+      "name": "SpectralHorse",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/SpectralHorse.blend",
+      "export": "exports/animals/SpectralHorse_Idle.fbx",
+      "preview": "previews/animals/SpectralHorse.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.24469,
+        4.91548,
+        6.66752
+      ],
+      "triangles": 468,
+      "materials": [
+        "SpectralHorse_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/SpectralHorse_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/SpectralHorse_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/SpectralHorse_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Haunted"
+    },
+    {
+      "name": "RobotMouse",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/RobotMouse.blend",
+      "export": "exports/animals/RobotMouse_Idle.fbx",
+      "preview": "previews/animals/RobotMouse.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.516,
+        3.055,
+        5.28
+      ],
+      "triangles": 408,
+      "materials": [
+        "RobotMouse_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/RobotMouse_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/RobotMouse_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/RobotMouse_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Robotic"
+    },
+    {
+      "name": "RobotCat",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/RobotCat.blend",
+      "export": "exports/animals/RobotCat_Idle.fbx",
+      "preview": "previews/animals/RobotCat.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.50884,
+        3.23622,
+        4.865
+      ],
+      "triangles": 456,
+      "materials": [
+        "RobotCat_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/RobotCat_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/RobotCat_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/RobotCat_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Robotic"
+    },
+    {
+      "name": "RobotDog",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/RobotDog.blend",
+      "export": "exports/animals/RobotDog_Idle.fbx",
+      "preview": "previews/animals/RobotDog.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.53,
+        2.69411,
+        4.78636
+      ],
+      "triangles": 432,
+      "materials": [
+        "RobotDog_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/RobotDog_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/RobotDog_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/RobotDog_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Robotic"
+    },
+    {
+      "name": "MechSpider",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/MechSpider.blend",
+      "export": "exports/animals/MechSpider_Idle.fbx",
+      "preview": "previews/animals/MechSpider.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        5.53,
+        2.275,
+        3.305
+      ],
+      "triangles": 396,
+      "materials": [
+        "MechSpider_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "HindL0",
+        "HindR0",
+        "HindL1",
+        "HindR1",
+        "HindL2",
+        "HindR2",
+        "HindL3",
+        "HindR3"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/MechSpider_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/MechSpider_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/MechSpider_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Robotic"
+    },
+    {
+      "name": "RobotDragon",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/RobotDragon.blend",
+      "export": "exports/animals/RobotDragon_Idle.fbx",
+      "preview": "previews/animals/RobotDragon.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        6.44316,
+        5.45524,
+        7.092
+      ],
+      "triangles": 444,
+      "materials": [
+        "RobotDragon_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail",
+        "WingL",
+        "WingR"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/RobotDragon_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/RobotDragon_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/RobotDragon_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Robotic"
+    },
+    {
+      "name": "Toucan",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Toucan.blend",
+      "export": "exports/animals/Toucan_Idle.fbx",
+      "preview": "previews/animals/Toucan.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.15,
+        2.685,
+        4.75
+      ],
+      "triangles": 264,
+      "materials": [
+        "Toucan_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "Tail",
+        "HindL",
+        "WingL",
+        "HindR",
+        "WingR"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Toucan_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Toucan_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Toucan_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Jungle"
+    },
+    {
+      "name": "Monkey",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Monkey.blend",
+      "export": "exports/animals/Monkey_Idle.fbx",
+      "preview": "previews/animals/Monkey.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.65,
+        3.26,
+        4.66
+      ],
+      "triangles": 348,
+      "materials": [
+        "Monkey_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Monkey_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Monkey_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Monkey_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Jungle"
+    },
+    {
+      "name": "Gorilla",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Gorilla.blend",
+      "export": "exports/animals/Gorilla_Idle.fbx",
+      "preview": "previews/animals/Gorilla.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        4.44,
+        3.87,
+        4.62
+      ],
+      "triangles": 336,
+      "materials": [
+        "Gorilla_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Gorilla_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Gorilla_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Gorilla_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Jungle"
+    },
+    {
+      "name": "Panther",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Panther.blend",
+      "export": "exports/animals/Panther_Idle.fbx",
+      "preview": "previews/animals/Panther.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        1.91359,
+        3.065,
+        4.92
+      ],
+      "triangles": 372,
+      "materials": [
+        "Panther_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Panther_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Panther_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Panther_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Jungle"
+    },
+    {
+      "name": "Tiger",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Tiger.blend",
+      "export": "exports/animals/Tiger_Idle.fbx",
+      "preview": "previews/animals/Tiger.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.24787,
+        2.95144,
+        4.82757
+      ],
+      "triangles": 468,
+      "materials": [
+        "Tiger_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Tiger_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Tiger_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Tiger_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Jungle"
+    },
+    {
+      "name": "Koi",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Koi.blend",
+      "export": "exports/animals/Koi_Idle.fbx",
+      "preview": "previews/animals/Koi.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        3.96017,
+        2.47024,
+        5.7938
+      ],
+      "triangles": 264,
+      "materials": [
+        "Koi_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "WingL",
+        "WingR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Koi_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Koi_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Koi_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Sakura"
+    },
+    {
+      "name": "Panda",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Panda.blend",
+      "export": "exports/animals/Panda_Idle.fbx",
+      "preview": "previews/animals/Panda.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.94081,
+        4.36243,
+        4.625
+      ],
+      "triangles": 324,
+      "materials": [
+        "Panda_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Panda_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Panda_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Panda_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Sakura"
+    },
+    {
+      "name": "Crane",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Crane.blend",
+      "export": "exports/animals/Crane_Idle.fbx",
+      "preview": "previews/animals/Crane.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.15,
+        3.85,
+        4.68761
+      ],
+      "triangles": 276,
+      "materials": [
+        "Crane_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "Tail",
+        "HindL",
+        "WingL",
+        "HindR",
+        "WingR"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Crane_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Crane_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Crane_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Sakura"
+    },
+    {
+      "name": "Kitsune",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Kitsune.blend",
+      "export": "exports/animals/Kitsune_Idle.fbx",
+      "preview": "previews/animals/Kitsune.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        4.01185,
+        3.41744,
+        5.13025
+      ],
+      "triangles": 408,
+      "materials": [
+        "Kitsune_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Kitsune_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Kitsune_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Kitsune_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Sakura"
+    },
+    {
+      "name": "EasternDragon",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/EasternDragon.blend",
+      "export": "exports/animals/EasternDragon_Idle.fbx",
+      "preview": "previews/animals/EasternDragon.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        3.63356,
+        5.57173,
+        7.28307
+      ],
+      "triangles": 492,
+      "materials": [
+        "EasternDragon_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/EasternDragon_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/EasternDragon_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/EasternDragon_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Sakura"
+    },
+    {
+      "name": "Crab",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Crab.blend",
+      "export": "exports/animals/Crab_Idle.fbx",
+      "preview": "previews/animals/Crab.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        5.71,
+        2.78455,
+        2.67
+      ],
+      "triangles": 420,
+      "materials": [
+        "Crab_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "HindL0",
+        "HindL1",
+        "HindL2",
+        "HindL3",
+        "ForeL",
+        "HindR0",
+        "HindR1",
+        "HindR2",
+        "HindR3",
+        "ForeR"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Crab_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Crab_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Crab_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Ocean"
+    },
+    {
+      "name": "Octopus",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Octopus.blend",
+      "export": "exports/animals/Octopus_Idle.fbx",
+      "preview": "previews/animals/Octopus.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        4.61,
+        3.135,
+        3.15
+      ],
+      "triangles": 396,
+      "materials": [
+        "Octopus_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "HindL0",
+        "HindL1",
+        "HindL2",
+        "HindL3",
+        "HindR0",
+        "HindR1",
+        "HindR2",
+        "HindR3"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Octopus_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Octopus_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Octopus_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Ocean"
+    },
+    {
+      "name": "Dolphin",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Dolphin.blend",
+      "export": "exports/animals/Dolphin_Idle.fbx",
+      "preview": "previews/animals/Dolphin.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        3.96017,
+        2.63698,
+        6.08808
+      ],
+      "triangles": 228,
+      "materials": [
+        "Dolphin_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "WingL",
+        "WingR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Dolphin_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Dolphin_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Dolphin_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Ocean"
+    },
+    {
+      "name": "Shark",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Shark.blend",
+      "export": "exports/animals/Shark_Idle.fbx",
+      "preview": "previews/animals/Shark.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        3.96017,
+        3.07085,
+        5.39808
+      ],
+      "triangles": 336,
+      "materials": [
+        "Shark_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "WingL",
+        "WingR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Shark_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Shark_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Shark_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Ocean"
+    },
+    {
+      "name": "Whale",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Whale.blend",
+      "export": "exports/animals/Whale_Idle.fbx",
+      "preview": "previews/animals/Whale.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        3.96017,
+        3.38217,
+        5.32358
+      ],
+      "triangles": 312,
+      "materials": [
+        "Whale_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "WingL",
+        "WingR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Whale_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Whale_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Whale_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Ocean"
+    },
+    {
+      "name": "Penguin",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Penguin.blend",
+      "export": "exports/animals/Penguin_Idle.fbx",
+      "preview": "previews/animals/Penguin.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.15,
+        2.685,
+        3.42624
+      ],
+      "triangles": 264,
+      "materials": [
+        "Penguin_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "Tail",
+        "HindL",
+        "WingL",
+        "HindR",
+        "WingR"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Penguin_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Penguin_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Penguin_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Snow"
+    },
+    {
+      "name": "Seal",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Seal.blend",
+      "export": "exports/animals/Seal_Idle.fbx",
+      "preview": "previews/animals/Seal.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        3.96017,
+        2.34148,
+        5.45308
+      ],
+      "triangles": 276,
+      "materials": [
+        "Seal_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "WingL",
+        "WingR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Seal_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Seal_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Seal_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Snow"
+    },
+    {
+      "name": "Reindeer",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Reindeer.blend",
+      "export": "exports/animals/Reindeer_Idle.fbx",
+      "preview": "previews/animals/Reindeer.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        3.75,
+        5.92,
+        6.3407
+      ],
+      "triangles": 468,
+      "materials": [
+        "Reindeer_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Reindeer_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Reindeer_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Reindeer_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Snow"
+    },
+    {
+      "name": "PolarBear",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/PolarBear.blend",
+      "export": "exports/animals/PolarBear_Idle.fbx",
+      "preview": "previews/animals/PolarBear.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.78,
+        4.23678,
+        4.62
+      ],
+      "triangles": 288,
+      "materials": [
+        "PolarBear_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/PolarBear_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/PolarBear_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/PolarBear_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Snow"
+    },
+    {
+      "name": "Mammoth",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Mammoth.blend",
+      "export": "exports/animals/Mammoth_Idle.fbx",
+      "preview": "previews/animals/Mammoth.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        4.3532,
+        4.25,
+        5.75831
+      ],
+      "triangles": 396,
+      "materials": [
+        "Mammoth_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Mammoth_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Mammoth_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Mammoth_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true,
+      "biome": "Snow"
+    },
+    {
+      "name": "Leather",
+      "category": "lassos",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/lassos/Leather.blend",
+      "export": "exports/lassos/Leather.glb",
+      "preview": "previews/lassos/Leather.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.59042,
+        3.15428,
+        0.546
+      ],
+      "triangles": 1276,
+      "materials": [
+        "Leather_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Reinforced",
+      "category": "lassos",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/lassos/Reinforced.blend",
+      "export": "exports/lassos/Reinforced.glb",
+      "preview": "previews/lassos/Reinforced.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.64086,
+        3.15861,
+        0.546
+      ],
+      "triangles": 1288,
+      "materials": [
+        "Reinforced_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Iron",
+      "category": "lassos",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/lassos/Iron.blend",
+      "export": "exports/lassos/Iron.glb",
+      "preview": "previews/lassos/Iron.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.63174,
+        3.23526,
+        0.55507
+      ],
+      "triangles": 1312,
+      "materials": [
+        "Iron_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Gold",
+      "category": "lassos",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/lassos/Gold.blend",
+      "export": "exports/lassos/Gold.glb",
+      "preview": "previews/lassos/Gold.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.5986,
+        3.16727,
+        0.611
+      ],
+      "triangles": 1336,
+      "materials": [
+        "Gold_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Crystal",
+      "category": "lassos",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/lassos/Crystal.blend",
+      "export": "exports/lassos/Crystal.glb",
+      "preview": "previews/lassos/Crystal.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.60987,
+        3.25471,
+        0.56438
+      ],
+      "triangles": 1384,
+      "materials": [
+        "Crystal_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "Cosmic",
+      "category": "lassos",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/lassos/Cosmic.blend",
+      "export": "exports/lassos/Cosmic.glb",
+      "preview": "previews/lassos/Cosmic.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        2.65119,
+        3.325,
+        0.55507
+      ],
+      "triangles": 1492,
+      "materials": [
+        "Cosmic_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "StrawDummy",
+      "category": "training",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/training/StrawDummy.blend",
+      "export": "exports/training/StrawDummy.glb",
+      "preview": "previews/training/StrawDummy.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        6.64,
+        6.41,
+        2.6
+      ],
+      "triangles": 756,
+      "materials": [
+        "StrawDummy_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "StoneDummy",
+      "category": "training",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/training/StoneDummy.blend",
+      "export": "exports/training/StoneDummy.glb",
+      "preview": "previews/training/StoneDummy.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        5.4,
+        6.41,
+        2.6
+      ],
+      "triangles": 696,
+      "materials": [
+        "StoneDummy_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "IronDummy",
+      "category": "training",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/training/IronDummy.blend",
+      "export": "exports/training/IronDummy.glb",
+      "preview": "previews/training/IronDummy.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        5.63,
+        6.41,
+        2.6
+      ],
+      "triangles": 732,
+      "materials": [
+        "IronDummy_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "GoldDummy",
+      "category": "training",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/training/GoldDummy.blend",
+      "export": "exports/training/GoldDummy.glb",
+      "preview": "previews/training/GoldDummy.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        5.4,
+        6.95659,
+        2.6
+      ],
+      "triangles": 744,
+      "materials": [
+        "GoldDummy_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    },
+    {
+      "name": "CrystalDummy",
+      "category": "training",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/training/CrystalDummy.blend",
+      "export": "exports/training/CrystalDummy.glb",
+      "preview": "previews/training/CrystalDummy.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        5.6633,
+        6.41,
+        2.6
+      ],
+      "triangles": 744,
+      "materials": [
+        "CrystalDummy_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [],
+      "animations": [],
+      "importStatus": "local_parts_only",
+      "blenderRoundTrip": true
+    }
+  ]
+}

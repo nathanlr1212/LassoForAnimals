@@ -1,0 +1,56 @@
+{
+  "assets": [
+    {
+      "name": "Cow",
+      "category": "animals",
+      "version": 1,
+      "blenderVersion": "5.3.1",
+      "blend": "blender/animals/Cow.blend",
+      "export": "exports/animals/Cow_Idle.fbx",
+      "preview": "previews/animals/Cow.png",
+      "studsPerUnit": 1,
+      "sizeXYZStuds": [
+        3.35407,
+        4.55952,
+        5.24178
+      ],
+      "triangles": 708,
+      "materials": [
+        "Cow_Palette"
+      ],
+      "colors": "Palette",
+      "bones": [
+        "Root",
+        "Body",
+        "Head",
+        "ForeL",
+        "HindL",
+        "ForeR",
+        "HindR",
+        "Tail"
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "export": "exports/animals/Cow_Idle.fbx",
+          "fps": 24,
+          "frames": 48
+        },
+        {
+          "name": "Walk",
+          "export": "exports/animals/Cow_Walk.fbx",
+          "fps": 24,
+          "frames": 24
+        },
+        {
+          "name": "Capture",
+          "export": "exports/animals/Cow_Capture.fbx",
+          "fps": 24,
+          "frames": 24
+        }
+      ],
+      "importStatus": "study",
+      "blenderRoundTrip": true
+    }
+  ]
+}

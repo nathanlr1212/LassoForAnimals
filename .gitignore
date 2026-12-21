@@ -1,0 +1,7 @@
+/.tools/
+/build/
+*.rbxl.lock
+*.rbxlx.lock
+*.blend[0-9]*
+__pycache__/
+*.pyc
