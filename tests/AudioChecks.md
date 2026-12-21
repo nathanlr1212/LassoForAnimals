@@ -50,3 +50,11 @@ assert(players == 1 and outputs == 1 and wires == 1)
 - Faça uma compra válida e confira uma confirmação suave. Tente uma compra sem saldo e confirme silêncio.
 - Silencie entre as notas de uma captura. Para facilitar o teste, aumente temporariamente capture.gap para 2 no módulo da cópia de teste antes de Play. Confirme que a atualização do perfil chegou antes da segunda nota. Reative e confira que nenhuma nota antiga retorna. Restaure o intervalo original.
 - Repita os três sucessos com som desligado e depois ligado. Reinicie o personagem e repita. Confira que nenhum efeito se repete indevidamente e que a contagem acima permanece estável.
+
+## Efeitos originais em avaliação
+
+Arquivos em assets/audio, mono PCM 16 bits a 44,1 kHz. Capture.wav (600 ms) e Action.wav (220 ms) são cortes com ajuste de nível de duas gerações ElevenLabs Sound Effects v2. Train.wav (160 ms) é provisório, feito do ataque filtrado e desacelerado de Action com ressonância sintetizada. A geração direta de treino não iniciou. Projeto https://elevenlabs.io/app/flows/7GksFBboQQmovAcDPKNS.
+
+Nenhum arquivo foi publicado no Roblox. Antes de publicar, confirmar licença e autorização. Após importar, inserir os IDs numéricos como strings em assets no AudioFeedback. Cada ID configurado acrescenta um AudioPlayer e um Wire, com a mesma saída. O contador acima cobre apenas o som integrado. Com todos os IDs, esperar quatro reprodutores, quatro conexões Wire e uma saída do sistema. Cada arquivo toca uma vez por sucesso, sem as alterações de velocidade ou temporizadores do som integrado. Se um clipe não estiver pronto, o som integrado cobre aquele evento.
+
+Build Rojo aprovado. Testes Luau simulados verificaram o comportamento sem IDs, a troca da reserva para clipes prontos, a interrupção entre eventos e o mute. Validar a mixagem por escuta, inclusive em celular, e repetir o Play após a importação.
